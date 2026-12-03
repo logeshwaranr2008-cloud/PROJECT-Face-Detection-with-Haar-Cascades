@@ -194,7 +194,7 @@ plt.show()
 
 ### III) Object Detection with Labels in an Image using MobileNet-SSD:
 
-<img width="496" height="562" alt="image" src="https://github.com/user-attachments/assets/ce4d8863-64a1-4152-aafa-1a72ea00e678" />
+<img width="492" height="560" alt="image" src="https://github.com/user-attachments/assets/8cfaf116-d6a7-4191-a432-e7f56d9a6a98" />
 
 ## RESULT:
 
